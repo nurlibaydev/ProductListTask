@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ProductListTask</string>
+    <string name="retry">Повторить попытку</string>
+</resources>
